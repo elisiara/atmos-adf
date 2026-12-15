@@ -93,7 +93,7 @@
 					"url": "https://kvatmosdevwestus2001elis.vault.azure.net/secretcs/visualcrossing-api-key-dev/730e5f87c17346f399cc2ad21c529a6b?api-version=2025-07-01",
 					"authentication": {
 						"type": "MSI",
-						"resource": "https://vault.azure.net/.default"
+						"resource": "https://vault.azure.net/"
 					}
 				}
 			}
