@@ -123,7 +123,7 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"variableName": "city",
+					"variableName": "date",
 					"value": {
 						"value": "@utcnow('yyyy-MM-dd')",
 						"type": "Expression"
@@ -138,6 +138,9 @@
 		},
 		"variables": {
 			"city": {
+				"type": "String"
+			},
+			"date": {
 				"type": "String"
 			}
 		},
