@@ -55,7 +55,7 @@
 						"type": "DatasetReference",
 						"parameters": {
 							"file_name": {
-								"value": "text\n@concat(\n    'estacao_',\n    formatDateTime(utcNow(),'yyyyMMddHHmmss'),\n    '.csv'\n)",
+								"value": "@concat(\n    'estacao_',\n    formatDateTime(utcNow(),'yyyyMMddHHmmss'),\n    '.csv'\n)",
 								"type": "Expression"
 							}
 						}
